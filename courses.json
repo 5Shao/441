@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Bachelor of Nursing",
+        "description": "Comprehensive training in nursing and health sciences.",
+        "image": "nursing.png",
+        "price": 20000
+    },
+    {
+        "id": 2,
+        "name": "Bachelor of Education (Primary)",
+        "description": "Prepare for a career in primary school teaching.",
+        "image": "education.png",
+        "price": 18000
+    },
+    {
+        "id": 3,
+        "name": "Bachelor of Business",
+        "description": "Develop skills in business management and entrepreneurship.",
+        "image": "business.png",
+        "price": 15000
+    }
+]
